@@ -2,4 +2,4 @@ Welcome to the PHP-OriginalMailForm wiki!
 
 ## Release
 
-[1.0.1](Release-Notes:-1.0.1)
+[1.0.1](https://github.com/yusukesasaki-com/PHP-OriginalMailForm/wiki/Release-Notes:-1.0.1)
